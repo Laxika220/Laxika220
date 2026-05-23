@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**Laxika220/Laxika220** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student who enjoys identifying real-world problems and solving them through technology. I have explored various areas of programming and development, including Java, Python, C++, SQL, MongoDB, Spring Boot, HTML, CSS, JavaScript, Kotlin, and automation using UiPath.
 
-Here are some ideas to get you started:
+I work with tools such as Visual Studio, Android Studio, and Figma for development and design. My primary interests lie in Artificial Intelligence and application development, especially building solutions for everyday challenges—like finding the most relevant GIF during chats or calculating the digital carbon footprint of unread emails in an inbox.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- Languages: Java, Python, C++, JavaScript, Kotlin, SQL  
+- Backend: Spring Boot, MongoDB  
+- Frontend: HTML, CSS, JavaScript  
+- Tools: Visual Studio, Android Studio, Figma, UiPath  
+
+### 🚀 Interests
+- Artificial Intelligence  
+- App Development  
+- Problem Solving with Tech  
+
+### ⚡ Fun Fact
+I cannot handle spicy food 🌶️
